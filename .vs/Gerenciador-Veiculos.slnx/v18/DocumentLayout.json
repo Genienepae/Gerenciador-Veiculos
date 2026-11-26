@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabriel.silva\\Desktop\\Gerenciador-Veiculos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37B5434E-C48D-4465-8CA0-1BB45330169F}|Gerenciador-Veiculos\\Gerenciador-Veiculos.csproj|c:\\users\\gabriel.silva\\desktop\\gerenciador-veiculos\\gerenciador-veiculos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{37B5434E-C48D-4465-8CA0-1BB45330169F}|Gerenciador-Veiculos\\Gerenciador-Veiculos.csproj|solutionrelative:gerenciador-veiculos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\gabriel.silva\\Desktop\\Gerenciador-Veiculos\\Gerenciador-Veiculos\\Form1.cs",
+              "RelativeDocumentMoniker": "Gerenciador-Veiculos\\Form1.cs",
+              "ToolTip": "C:\\Users\\gabriel.silva\\Desktop\\Gerenciador-Veiculos\\Gerenciador-Veiculos\\Form1.cs [Projeto]",
+              "RelativeToolTip": "Gerenciador-Veiculos\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T16:54:39.445Z",
+              "EditorCaption": " [Projeto]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

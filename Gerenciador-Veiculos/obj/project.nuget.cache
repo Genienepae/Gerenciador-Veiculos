@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "7lZqx6kZ2LA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\gabriel.silva\\Desktop\\Gerenciador-Veiculos\\Gerenciador-Veiculos\\Gerenciador-Veiculos.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gabriel.silva\\.nuget\\packages\\bouncycastle.cryptography\\2.5.1\\bouncycastle.cryptography.2.5.1.nupkg.sha512",
+    "C:\\Users\\gabriel.silva\\.nuget\\packages\\google.protobuf\\3.30.0\\google.protobuf.3.30.0.nupkg.sha512",
+    "C:\\Users\\gabriel.silva\\.nuget\\packages\\k4os.compression.lz4\\1.3.8\\k4os.compression.lz4.1.3.8.nupkg.sha512",
+    "C:\\Users\\gabriel.silva\\.nuget\\packages\\k4os.compression.lz4.streams\\1.3.8\\k4os.compression.lz4.streams.1.3.8.nupkg.sha512",
+    "C:\\Users\\gabriel.silva\\.nuget\\packages\\k4os.hash.xxhash\\1.0.8\\k4os.hash.xxhash.1.0.8.nupkg.sha512",
+    "C:\\Users\\gabriel.silva\\.nuget\\packages\\mysql.data\\9.3.0\\mysql.data.9.3.0.nupkg.sha512",
+    "C:\\Users\\gabriel.silva\\.nuget\\packages\\zstdsharp.port\\0.8.5\\zstdsharp.port.0.8.5.nupkg.sha512"
+  ],
+  "logs": []
+}
